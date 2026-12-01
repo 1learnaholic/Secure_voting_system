@@ -1,0 +1,7 @@
+# Election data must never be uploaded to GitHub
+voting.db
+admin_key.json
+test_voting.db
+test_admin_key.json
+__pycache__/
+*.pyc
